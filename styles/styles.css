@@ -1,53 +1,56 @@
-body {
+.pagina {
     font-family: 'Poppins', sans-serif;
     font-weight: 400;
     font-size: 16px;
-
     background-color: #F8F4FA;
     color: #2F243A;
 }
 
-h1 {
+.titulo-principal {
     font-size: 36px;
     font-weight: 700;
     color: #5E548E;
 }
 
-h2 {
+.titulo-secundario {
     font-size: 28px;
     font-weight: 600;
     color: #5E548E;
 }
 
-h3 {
+.titulo-terciario {
     font-size: 22px;
     font-weight: 600;
-    color: #9F86C0;
+    color: #5E548E;
 }
 
-p {
+.texto {
     font-size: 16px;
     font-weight: 400;
 }
 
-a {
-    color: #5E548E;
-}
-
-a:hover {
-    color: #9F86C0;
-}
-
-header {
+.encabezado {
     background-color: #5E548E;
     color: #F8F4FA;
 }
 
-header a {
+.navegacion-enlace {
     color: #F8F4FA;
 }
 
-footer {
+.navegacion-enlace:hover {
+    color: #E0B1CB;
+}
+
+.pie-pagina {
     background-color: #5E548E;
     color: #F8F4FA;
+}
+
+.pie-enlace {
+    color: #F8F4FA;
+}
+
+.pie-enlace:hover {
+    color: #E0B1CB;
 }
