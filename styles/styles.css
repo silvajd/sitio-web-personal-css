@@ -1,0 +1,53 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+
+    background-color: #F8F4FA;
+    color: #2F243A;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #5E548E;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #5E548E;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #9F86C0;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+a {
+    color: #5E548E;
+}
+
+a:hover {
+    color: #9F86C0;
+}
+
+header {
+    background-color: #5E548E;
+    color: #F8F4FA;
+}
+
+header a {
+    color: #F8F4FA;
+}
+
+footer {
+    background-color: #5E548E;
+    color: #F8F4FA;
+}
