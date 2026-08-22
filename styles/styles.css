@@ -1,3 +1,5 @@
+/* Estilos generales */
+
 .pagina {
     font-family: 'Poppins', sans-serif;
     font-weight: 400;
@@ -5,6 +7,9 @@
     background-color: #F8F4FA;
     color: #2F243A;
 }
+
+
+/* Tipografía */
 
 .titulo-principal {
     font-size: 36px;
@@ -29,18 +34,51 @@
     font-weight: 400;
 }
 
+
+/* Encabezado */
+
 .encabezado {
     background-color: #5E548E;
     color: #F8F4FA;
+    padding: 20px;
+    text-align: center;
+}
+
+.encabezado-titulo {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+
+/* Navegación */
+
+.navegacion-lista {
+    list-style: none;
+    padding: 0;
+}
+
+.navegacion-item {
+    display: inline-block;
+    margin: 0 10px;
 }
 
 .navegacion-enlace {
     color: #F8F4FA;
+    text-decoration: none;
+    font-weight: 500;
 }
 
 .navegacion-enlace:hover {
     color: #E0B1CB;
 }
+
+
+/* Pie de página */
 
 .pie-pagina {
     background-color: #5E548E;
